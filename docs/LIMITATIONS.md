@@ -12,7 +12,7 @@ The engine can reject structural identity mismatches; it cannot prove that a ven
 - The CLI accepts a **trusted operator-selected local input/output path**. It has normal filesystem permissions, not a filesystem sandbox. Do not expose it as a public file-processing service without an additional sandbox. Output symlink/concurrent-writer behavior and transactional durability across the two report files are not guaranteed.
 - Size/nesting limits bound routine malformed data. They do not establish resistance to every memory/CPU denial of service or a formally audited parser. Do not run untrusted Python from a release you have not inspected.
 - Provider URLs are descriptive metadata, not fetched or active hyperlinks in the report. The registry's reference links lead to third-party content with its own trust and terms.
-- The surrounding Grok Bot can have tools and permissions unrelated to this core. A hostile web page, post, PDF or repository instruction can still attack that agent. The workflow tells it to ignore embedded instructions; actual tool containment must be enforced and tested by the host. No end-to-end prompt-injection immunity is claimed.
+- The surrounding AI agent host can have tools and permissions unrelated to this core. A hostile web page, post, PDF or repository instruction can still attack that agent. The workflow tells it to ignore embedded instructions; actual tool containment must be enforced and tested by the host. No end-to-end prompt-injection immunity is claimed.
 
 ## Market and methodology limits
 
@@ -32,4 +32,4 @@ A future simulator/backtest must compare point-in-time BTC and ETH buy-and-hold 
 
 ## Unverified launch conditions
 
-Grok Bot skill saving/cloud execution/routines, real provider collection, real-market snapshots and hosted CI have not been tested. Source registry identities and docs were checked as references; X posts were not ingested and no personal track record was audited. No public repository exists for this release yet. Read [RELEASE.md](RELEASE.md) before publication.
+External agent skill installation, cloud execution, and scheduled routines, real provider collection, real-market snapshots and hosted CI have not been tested. Source registry identities and docs were checked as references; X posts were not ingested and no personal track record was audited. No public repository exists for this release yet. Read [RELEASE.md](RELEASE.md) before publication.

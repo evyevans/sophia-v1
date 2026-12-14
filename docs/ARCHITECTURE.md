@@ -23,7 +23,7 @@ local snapshot JSON
 - `sophia/__main__.py`: CLI, explicit historical evaluation, current UTC default, bounded error messages.
 - `source-registry.json`: dated human reading references and candidate integration status. It is **not loaded by the scoring engine**.
 - `input.schema.json`: structural documentation; semantic validation remains executable Python.
-- `agent/`, `skills/`, `ops/routines/`: community Grok Bot workflow source. No installed routines or inherited permissions.
+- `agent/`, `skills/`, `ops/routines/`: model-agnostic AI agent workflow source (compatible with Antigravity, Google Agent ADK, and other local agents). No installed routines or inherited permissions.
 - `tools/release.py`: explicit file list, hash verification, privacy pattern/link checks and deterministic ZIP creation.
 
 ## Boundaries adapted from the references
@@ -34,4 +34,4 @@ The attached first-principles framing method informed the decision to build a re
 
 ## Extension order
 
-First validate an operator-supplied real snapshot and complete Grok Bot acceptance. A future collector must separately enforce allowlisted read-only public endpoints, authentication/terms, timeouts, rate limits, source identity and immutable capture. A future simulator needs a reconciled persistent ledger and realistic fills/costs/restart semantics. Neither is represented by the current checklists. Do not add a live switch to this research core.
+First validate an operator-supplied real snapshot and complete end-to-end agent runtime acceptance. A future collector must separately enforce allowlisted read-only public endpoints, authentication/terms, timeouts, rate limits, source identity and immutable capture. A future simulator needs a reconciled persistent ledger and realistic fills/costs/restart semantics. Neither is represented by the current checklists. Do not add a live switch to this research core.

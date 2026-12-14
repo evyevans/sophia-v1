@@ -19,6 +19,6 @@ Arthur Hayes remains in the existing registry as a methodology reference with co
 2. Record a falsifiable thesis, its horizon, supporting and opposing evidence, and what would invalidate it. A reader's or investor's narrative is not evidence of endorsement.
 3. Compare an eventual simulated strategy against point-in-time BTC/ETH and cash/quote exposure with aligned dates, costs and negative results. No simulator or benchmark results are included.
 4. Preserve the 24/7 UTC, explicit source availability, independence, liquidity and identity checks. Market-neutral or leveraged approaches are research context only, outside the implemented scope.
-5. Manual Grok Bot first run, local evidence and optional owner-configured routines follow the existing setup. A fresh Bot inherits no client state, approvals, send permissions or private deployment credentials.
+5. Manual AI agent first run, local evidence and optional owner-configured routines follow the existing setup. A fresh agent session inherits no client state, approvals, send permissions or private deployment credentials.
 
 These are research requirements and documented methodology, not newly automated investment decisions. No claim is made that following the listed people improves results.

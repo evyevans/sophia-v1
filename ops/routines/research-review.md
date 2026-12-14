@@ -1,6 +1,6 @@
 # Optional research routine specification
 
-This is a template, not an installed or scheduled routine. First complete the one-time local demo and a Grok Bot acceptance run.
+This is a template, not an installed or scheduled routine. First complete the one-time local demo and a reviewed one-time agent acceptance run.
 
 Before enabling, the owner must explicitly supply: routine owner, IANA timezone, schedule, local evidence path, collection responsibility, output directory, retention policy and host permissions. A 24/7 market does not imply the chosen review schedule is continuous surveillance.
 

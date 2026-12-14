@@ -20,7 +20,7 @@ The built-in pattern checker detects selected credential formats, emails, local 
 
 ## Publication gates
 
-1. Complete a real Grok Bot one-time run, save the skill, inspect actual host permissions, and verify failure behavior. Routines remain opt-in and separately tested. No acceptance success is inferred from local unit tests.
+1. Complete a real one-time agent run (e.g., in Antigravity, Google Agent ADK, or another local agent runtime), save the skill, inspect actual host permissions, and verify failure behavior. Routines remain opt-in and separately tested. No acceptance success is inferred from local unit tests.
 2. Create a fresh repository only when the owner explicitly authorizes publication. Do not import private `.git` history or remotes. Enable and test private vulnerability reporting, then put its actual advisory URL in SECURITY.md.
 3. Run hosted CI on the real repository and record actual results. The workflow uses read-only contents permission, disables checkout credential persistence, uses immutable action commits and has no deploy step or secrets. A local pass is not hosted CI evidence.
 4. For real-data use, review provider terms, endpoint costs/limits, venue identity/constraints and dataset rights, then validate a fresh operator snapshot. Only the opt-in native BTC/USD collector is included; captured data is not redistributed. Kraken data-rights acceptance and all optional integration entitlements are unresolved; X ingestion remains disabled.

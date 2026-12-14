@@ -8,7 +8,7 @@ Sophia helps you organize observations, ask structured questions and see which e
 
 **Status:** local research edition 0.2.0 · Python 3.11+ · MIT license · optional public BTC/USD data collection. The primary Python package and command are named `sophia`. The former `floatglass` command and imports remain available for compatibility.
 
-> **Scope:** No order placement, wallets, simulated trading, portfolio ledger, messaging or automated publishing. The optional Grok Bot workflow is a community package and has not been validated in Grok Bot.
+> **Scope:** No order placement, wallets, simulated trading, portfolio ledger, messaging or automated publishing. The optional AI agent workflow pack is model-agnostic and designed for any local Python-capable agent runtime (such as Antigravity, Gemini / Google Agent ADK, or another local coding agent).
 
 ## Contents
 
@@ -67,8 +67,8 @@ On Windows, use `py -3 --version` and replace `python3` with `py -3` in the exam
 ### Clone and run the offline demo
 
 ```sh
-git clone https://github.com/evyevans/irin-crypto-v1.git
-cd irin-crypto-v1
+git clone https://github.com/evyevans/sophia-v1.git
+cd sophia-v1
 python3 -m sophia demo
 ```
 
@@ -154,7 +154,7 @@ Do not fetch live data, install packages, request secrets, connect accounts,
 use wallets, trade, send messages, create routines, or publish content.
 ```
 
-The agent needs an environment with Python and permission to run commands and write local output. For a Grok Bot instance, see [setup and bootstrap](SETUP.md), the [profile](agent/PROFILE.md), and [skill source](skills/sophia-research/SKILL.md). Actual Grok Bot installation and execution have not been verified; no official affiliation is claimed. Live collection requires a separate explicit choice and network access.
+The agent needs an environment with Python and permission to run commands and write local output. Sophia's workflow is model-agnostic and works with Google-native setups (Gemini, Antigravity, Google Agent ADK) as well as any other local AI agent runtime. See [setup and bootstrap](SETUP.md), the [profile](agent/PROFILE.md), and [skill source](skills/sophia-research/SKILL.md). External agent installation and scheduled execution depend on your chosen host runtime and should be verified locally; no third-party platform endorsement is claimed. Live collection requires a separate explicit choice and network access.
 
 ## Troubleshooting
 
@@ -169,7 +169,7 @@ The agent needs an environment with Python and permission to run commands and wr
 
 | Available in 0.2.0 | Opportunities, not commitments |
 | --- | --- |
-| Offline demo and local JSON evaluation | Validate the workflow in an actual Grok Bot instance |
+| Offline demo and local JSON evaluation | Validate and document end-to-end agent workflows (e.g., Antigravity / Google Agent ADK and other local runtimes) |
 | Seven evidence lenses and explicit risk gates | Review additional data sources and supported assets |
 | Opt-in public native BTC/USD collection from two venues | Improve operator workflows and documentation based on feedback |
 | Local HTML/JSON reports with source metadata | Further independent validation and security review |

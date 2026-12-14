@@ -1,4 +1,4 @@
-# Setup and Grok Bot bootstrap
+# Setup and AI agent bootstrap
 
 ## Local first
 
@@ -6,11 +6,11 @@ Extract the release and open a terminal in its root. Python 3.11+ is the only ru
 
 An evaluation uses only a supplied JSON file and writes two local report files. `demo` writes to `demo-output/`; `evaluate` writes to `research-output/`. `--output` selects another local directory. Repeated runs replace the two reports; retain copies externally if you need immutable research history. Each file is replaced atomically; the two-file bundle is not a transactional store. Match the input hash in both artifacts if a write is interrupted.
 
-## Grok Bot workflow pack
+## Agent workflow pack
 
-Documentation checked on 2026-10-30: [Skills and routines](https://docs.x.ai/grok-bot/skills-routines-and-automations). The official workflow starts with a one-time task, saves a reliable method as a skill, then adds a routine. This is Grok Bot guidance, separate from Grok Build and the xAI API. Local Python tests do not validate the cloud computer, skill library or routine delivery.
+Sophia's workflow pack is model-agnostic and designed to work with any AI agent runtime that can read local repository files and execute Python 3.11+ commands — including Google-native environments (**Antigravity**, **Gemini**, and **Google Agent ADK**) as well as other local coding or research agents. The recommended workflow starts with a one-time reviewed task, registers the verified process as a reusable skill ([SKILL.md](skills/sophia-research/SKILL.md)), and only adds an optional schedule after manual verification. Local Python tests do not validate a specific host runtime's skill library, sandbox, or scheduler.
 
-Place this complete release on the Bot's computer through the platform's supported file workflow. Use [agent/PROFILE.md](agent/PROFILE.md) as the focused description, then paste the following bootstrap. The supplied [SKILL.md](skills/sophia-research/SKILL.md) is a savable instruction source; automatic package discovery or marketplace installation has not been tested.
+Place this complete release in your agent's workspace or local project directory. Use [agent/PROFILE.md](agent/PROFILE.md) as the focused description, then paste the following bootstrap. The supplied [SKILL.md](skills/sophia-research/SKILL.md) is a savable instruction source; automatic package discovery or marketplace installation has not been tested.
 
 ```text
 Use this folder as the Sophia Research local workflow. First read README.md,
@@ -28,7 +28,7 @@ named Sophia Research using the supplied skill source. Do not claim any
 source or person endorsed its output. Report unsupported platform features.
 ```
 
-Read/save behavior, host permissions and actual execution in Grok Bot remain **UNVERIFIED**. Acceptance requires running this prompt in that product and inspecting the actual output. No Bot, skill registration or routine was created during release preparation.
+Read/save behavior, host permissions, and scheduled execution depend on the agent runtime you use and remain **UNVERIFIED** for external hosts. Acceptance requires running this prompt in your target runtime (such as Antigravity, Google Agent ADK, or another local agent) and inspecting the actual output. No agent instance, skill registration, or scheduled routine was created during release preparation.
 
 ## Real evidence prerequisites and costs
 
@@ -38,4 +38,4 @@ Five current, source-linked reviews are mandatory. Raw on-chain counts do not be
 
 ## Optional routine, after acceptance
 
-Use [the routine template](ops/routines/research-review.md) only after a successful reviewed one-time run. The user must choose owner, timezone, schedule, local inputs, output retention and host permissions. No automatic email or posting is included. Keep it quiet while the evidence state is unchanged; surface meaningful changes, failures or required input only. A prompt cannot sandbox the Bot's other tools.
+Use [the routine template](ops/routines/research-review.md) only after a successful reviewed one-time run. The user must choose owner, timezone, schedule, local inputs, output retention and host permissions. No automatic email or posting is included. Keep it quiet while the evidence state is unchanged; surface meaningful changes, failures or required input only. A prompt cannot sandbox an agent host's other tools.
